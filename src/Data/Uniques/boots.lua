@@ -1,4 +1,4 @@
--- Item data (c) Grinding Gear Games
+-- Item data (c) Grinding Gear Games 
 
 return {
 -- Boots: Armour
